@@ -1,0 +1,247 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fffaf3;
+  color: #333;
+}
+
+/* Google Font (Pacifico) for logo */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e75252;
+  padding: 15px 20px;
+  color: rgb(226, 228, 141);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-family: 'Pacifico', cursive;
+  font-size: 32px;
+  font-weight: normal;
+  color: #fff34f;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px #333;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar .nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.navbar .nav-links li a:hover {
+  text-decoration: underline;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+}
+
+#offers {
+  margin: 20px auto;
+  background-color: #ffe4b5;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 800px;
+  box-shadow: 0 0 10px #dca;
+}
+
+#chatbot {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 250px;
+  background-color: #fff3e0;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px #aaa;
+  z-index: 999;
+}
+
+#chatBox {
+  height: 150px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 5px;
+  margin-bottom: 5px;
+  background: #fff;
+}
+
+#userInput {
+  width: 70%;
+  padding: 6px;
+  margin-right: 5px;
+}
+
+button {
+  background-color: #FF7F50;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #e96a3c;
+}
+
+#product-list-section {
+  padding: 40px 20px 20px;
+  text-align: center;
+}
+
+#product-list-section h2 {
+  font-size: 28px;
+  color: #d24c4c;
+  margin-bottom: 20px;
+}
+
+#product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.product-card {
+  background-color: #fffaf0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  width: 160px;
+  text-align: center;
+  box-shadow: 0 0 5px #ccc;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+#bottom-sections {
+  display: flex;
+  justify-content: space-around;
+  margin: 30px 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+#checkout,
+#contact {
+  flex: 1 1 300px;
+  background-color: #fdf3e7;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px #ccc;
+}
+
+.checkout input,
+.checkout textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+#feedback {
+  margin: 30px auto;
+  text-align: center;
+  background-color: #fff0e0;
+  padding: 20px;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px #ccc;
+}
+
+#feedback h3 {
+  font-size: 24px;
+  color: #c05050;
+  margin-bottom: 15px;
+}
+
+textarea {
+  width: 90%;
+  height: 100px;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Footer styles */
+footer {
+  background-color: #d9534f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #ffe;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar .nav-links {
+    flex-direction: column;
+    background-color: #8B4513;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    display: none;
+  }
+
+  .navbar .nav-links.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  #chatbot {
+    width: 90%;
+    right: 5%;
+  }
+}

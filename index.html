@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Delight Grocery</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Font for attractive title -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+  
+  <style>
+    .site-title {
+      font-family: 'Pacifico', cursive;
+      font-size: 36px;
+      color: #fff34f;
+    }
+
+    footer {
+      background-color: #d9534f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #ffe;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo site-title">Delight Grocery</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#product-list-section">Products</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#feedback">Feedback</a></li>
+    </ul>
+  </nav>
+
+  <!-- Offer Banner -->
+  <section id="offers" class="offers"></section>
+
+  <!-- Chatbot -->
+  <section id="chatbot" class="chatbot">
+    <h3>Chat with us</h3>
+    <div id="chatBox" class="chat-box"></div>
+    <input type="text" id="userInput" placeholder="Type your message..." />
+    <button onclick="sendMessage()">Send</button>
+  </section>
+
+  <!-- Product Section -->
+  <section id="product-list-section">
+    <h2>Products</h2>
+    <div id="product-list" class="product-grid"></div>
+  </section>
+
+  <!-- Checkout & Contact -->
+  <section id="bottom-sections" class="bottom-sections">
+    <div id="checkout" class="checkout"></div>
+    <div id="contact" class="contact">
+      <h3>Contact Us</h3>
+      <p>Email: support@delightgrocery.com</p>
+      <p>Phone: +91-9876543210</p>
+    </div>
+  </section>
+
+  <!-- Feedback -->
+  <section id="feedback" class="feedback">
+    <h3>Feedback</h3>
+    <textarea placeholder="Your feedback..."></textarea><br />
+    <button>Submit</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Delight Grocery. All rights reserved.</p>
+    <p>Contact: <a href="mailto:support@delightgrocery.com">support@delightgrocery.com</a></p>
+    <p>Phone: +91-9876543210</p>
+    <div>
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
